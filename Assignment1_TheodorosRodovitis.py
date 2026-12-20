@@ -12,7 +12,7 @@ def idw(grid):
         new_line = [] # Also, we create a list to store the new line/row
         for v, value in enumerate(line):
             if value is None: # Now we will calculate the unknown values using IDW
-                weighted_values= 0 
+                weighted_values= 0 #reset totals for each unknown cell
                 weights_sum = 0 
                 for dl, dv, known_value in values:
                     dl=l-dl # Calculate the row difference between the known value and the unknown value
