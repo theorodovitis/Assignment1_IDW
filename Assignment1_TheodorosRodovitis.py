@@ -9,7 +9,7 @@ def idw(grid):
         return grid
     new_grid = [] # We create a list to store the new grid
     for l,line in enumerate(grid): # Now we create a loop to find the unknown values 
-        new_line = [] # Also, we create a list to store the new line
+        new_line = [] # Also, we create a list to store the new line/row
         for v, value in enumerate(line):
             if value is None: # Now we will calculate the unknown values using IDW
                 weighted_values= 0 
